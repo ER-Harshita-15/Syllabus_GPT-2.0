@@ -1,0 +1,20 @@
+# Node
+node_modules/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environments
+.env
+
+# Data folders
+logs/
+
+# Venv's
+venv/
+env/
+*.env
+.venv/
+
